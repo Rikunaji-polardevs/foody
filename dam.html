@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MKN_RIOT_V5_STREET_FLIER</title>
+    <style>
+        /* RAW BRUTALIST STYLE - NO AI POLISH */
+        body {
+            background: #222;
+            background-image: radial-gradient(#444 1px, transparent 1px);
+            background-size: 20px 20px;
+            color: #fff;
+            font-family: "Arial Black", sans-serif;
+            padding: 20px;
+            margin: 0;
+        }
+
+        /* BOX IS STATIC - NO FLOATING */
+        .flier-container {
+            width: 900px;
+            margin: 0 auto;
+            background: #fff;
+            border: 10px solid #ff0000;
+            color: #000;
+            padding: 0;
+            position: relative;
+            min-height: 1200px;
+        }
+
+        .header-strip {
+            background: #000;
+            color: #0f0;
+            padding: 10px;
+            font-size: 30px;
+            text-align: center;
+            border-bottom: 5px solid #ff0000;
+        }
+
+        /* CLUTTERED GRID - LOOKS HAND-MADE */
+        .menu-area {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            border: 2px solid #000;
+        }
+
+        .item-box {
+            border: 4px solid #000;
+            padding: 10px;
+            background: #fff;
+        }
+
+        /* PHOTOS: FULL COLOR, NO FILTERS */
+        .item-box img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border: 3px solid #000;
+            display: block;
+        }
+
+        .item-box h3 {
+            font-size: 14px;
+            margin: 10px 0;
+            background: #ffff00;
+            padding: 5px;
+            border: 2px solid #000;
+        }
+
+        .price {
+            font-size: 22px;
+            color: #0000ff;
+            font-weight: 900;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .order-btn {
+            background: #ff0000;
+            color: #fff;
+            width: 100%;
+            padding: 12px;
+            border: 3px solid #000;
+            font-weight: 900;
+            cursor: pointer;
+        }
+
+        .order-btn:active {
+            background: #000;
+        }
+
+        #log-footer {
+            background: #000;
+            color: #ffff00;
+            padding: 15px;
+            font-size: 20px;
+            text-align: right;
+            border-top: 10px solid #ff0000;
+        }
+
+        marquee {
+            background: #000;
+            color: #fff;
+            padding: 10px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <marquee scrollamount="12">MKN_RIOT_ORDER_SYSTEM_ONLINE // NO DISCOUNT // NO MERCY // 100% REAL FOOD // !!!</marquee>
+
+    <div class="flier-container">
+        <div class="header-strip">9_MODUL_MAKANAN_LIAR</div>
+
+        <div class="menu-area">
+            <div class="item-box">
+                <img src="https://awsimages.detik.net.id/community/media/visual/2023/08/18/resep-nasi-goreng-jawa_169.jpeg?w=600&q=90" alt="Nasi Goreng">
+                <h3>NASI GORENG BRUTAL</h3>
+                <span class="price">25K</span>
+                <button class="order-btn" onclick="add('NASI GORENG')">BELI</button>
+            </div>
+
+            <div class="item-box">
+                <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=500&q=80" alt="Geprek">
+                <h3>AYAM GEPREK CC</h3>
+                <span class="price">22K</span>
+                <button class="order-btn" onclick="add('AYAM GEPREK')">BELI</button>
+            </div>
+
+            <div class="item-box">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=500&q=80" alt="Burger">
+                <h3>BURGER RONGSOK</h3>
+                <span class="price">35K</span>
+                <button class="order-btn" onclick="add('BURGER')">BELI</button>
+            </div>
+
+            <div class="item-box">
+                <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=500&q=80" alt="Mie">
+                <h3>MIE GORENG GLITCH</h3>
+                <span class="price">30K</span>
+                <button class="order-btn" onclick="add('MIE GORENG')">BELI</button>
+            </div>
+
+            <div class="item-box">
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=500&q=80" alt="Pizza">
+                <h3>PIZZA ANARKI</h3>
+                <span class="price">55K</span>
+                <button class="order-btn" onclick="add('PIZZA')">BELI</button>
+            </div>
+
+            <div class="item-box">
+                <img src="https://images.unsplash.com/photo-1496116218417-1a781b1c416c?auto=format&fit=crop&w=500&q=80" alt="Dimsum">
+                <h3>DIMSUM UNDERGROUND</h3>
+                <span class="price">20K</span>
+                <button class="order-btn" onclick="add('DIMSUM')">BELI</button>
+            </div>
+
+            <div class="item-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyErCejcyvagZv9EKUR8oWLUaoXWprVnN4kA&s" alt="Fries">
+                <h3>FRIES CHAOS</h3>
+                <span class="price">18K</span>
+                <button class="order-btn" onclick="add('FRIES')">BELI</button>
+            </div>
+
+            <div class="item-box">
+                <img src="https://images.unsplash.com/photo-1559496417-e7f25cb247f3?auto=format&fit=crop&w=500&q=80" alt="Kopi">
+                <h3>KOPI AREN LIAR</h3>
+                <span class="price">18K</span>
+                <button class="order-btn" onclick="add('KOPI')">BELI</button>
+            </div>
+
+            <div class="item-box">
+                <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=500&q=80" alt="Teh">
+                <h3>ES TEH BATERAI</h3>
+                <span class="price">8K</span>
+                <button class="order-btn" onclick="add('ES TEH')">BELI</button>
+            </div>
+        </div>
+
+        <div id="log-footer">
+            ORDERS_IN_QUEUE: <span id="num">0</span>
+        </div>
+    </div>
+
+    <script>
+        let counter = 0;
+        function add(n) {
+            counter++;
+            document.getElementById('num').innerText = counter;
+            alert("INPUT BERHASIL: " + n);
+        }
+    </script>
+</body>
+</html>
